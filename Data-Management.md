@@ -1,9 +1,9 @@
-## Database
+## 1. Database
 This platform was built with Google Cloud Platform's (GCP) Firestore Databases in mind.  These are NoSQL databases that are hosted on the GCP with good documentation and support for queries and management.  Follow the installation instructions for a walkthrough on setting up the Google Cloud API for use.  Additionally, this application requires 3 data collections (data buckets): "users", "devices", "chats" for use in the API and management of data.  
 
 The benefit of NoSQL is its flexibility in data fields.  The order does not matter and creation/definition of all data fields is not required immediately.  A document is the name for pieces of data that contain data fields. Therefore the file structure in Google Firestore would be: collection/document/field  The explanation of each document for each data type is as follows:
 
-## Documents
+## 2. Documents
 "users" documents contain:
 * name 
 * username
@@ -58,7 +58,7 @@ The benefit of NoSQL is its flexibility in data fields.  The order does not matt
             "msgContent": "hello!",
             }`
 
-## Platform Examples
+## 3. Platform Examples
 Google Cloud Platform's Firestore Console
 
 ![image](https://user-images.githubusercontent.com/56003386/167359159-9e55344c-da22-4ff3-988b-3c0f4e75a689.png)
