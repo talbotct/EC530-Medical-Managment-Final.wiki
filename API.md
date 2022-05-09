@@ -1,1 +1,39 @@
-# API
+## 1. Overview
+This API was developed using a Flask and Flask_Restful framework.  It supports GET, POST, PUT and DELETE requests for managing the various Users, Devices and Chats.  The application can do this similarly to the direct API calls in the framework of the application.  The .json format works best for the Google Firestore database which is why my API calls are done in this manner.  Below are some examples of requests of different types for each document type.  All 4 types of requests are supported for each even if not shown visually.  For an explanation of the different data fields used by each section please see the Data Management page of the wiki.
+
+## 2. Users
+
+`api.add_resource(userList, '/user/')`
+
+`api.add_resource(user, '/user/<string:username>')`
+
+Example GET request using username to find target:
+
+![image](https://user-images.githubusercontent.com/56003386/167360282-4594bd89-099d-40ca-b758-e97cc658fff7.png)
+
+Example POST request in the .json format:
+
+![image](https://user-images.githubusercontent.com/56003386/167361844-a842bcd8-3d7a-4293-9580-b3a0ef8a8cf2.png)
+
+
+## 3. Chats
+`api.add_resource(chatList, '/chat/')`
+
+`api.add_resource(chat, '/chat/<string:chatID>')`
+
+Example GET request for devices, document ID automatically assigned from Firestore can also be used for accessing:
+
+![image](https://user-images.githubusercontent.com/56003386/167363333-b3364a74-3b3b-4c03-8aff-ed1b7235d5c6.png)
+
+
+## 4. Devices
+`api.add_resource(deviceList, '/device/')`
+
+`api.add_resource(device, '/device/<string:deviceID>')`
+
+Example GET request for devices, document ID automatically assigned from Firestore can also be used for accessing:
+![image](https://user-images.githubusercontent.com/56003386/167361763-2a0fcd49-d4f0-4227-9af8-785c7bc58948.png)
+
+Example DELETE request for a device (gif):
+
+![ezgif-4-2bf8302be4](https://user-images.githubusercontent.com/56003386/167363067-93a9ad6e-fcb7-43f2-9db2-cbe6e2e6c7ab.gif)
