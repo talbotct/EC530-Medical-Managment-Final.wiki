@@ -42,3 +42,15 @@ Example GET request for devices, document ID automatically assigned from Firesto
 Example DELETE request for a device (gif):
 
 ![ezgif-4-2bf8302be4](https://user-images.githubusercontent.com/56003386/167363067-93a9ad6e-fcb7-43f2-9db2-cbe6e2e6c7ab.gif)
+
+## 5. Cloud Hosting
+The API and web application were both hosted on Google Cloud Platform's Compute Engine.  This was easy to do since the code was already on the Google Cloud Platform environment.  This was taken down after making it work as I was being charged.  In the future perhaps I could make a container for it to deploy even easier.
+
+VM hosting on Compute Engine:
+
+![VMhost](https://user-images.githubusercontent.com/56003386/167365733-7efb4484-3ab4-420a-a7df-2393da8cdb92.png)
+
+API and App on Compute Engine accessed on my browser:
+
+![ec0873a8837805c58845b97fe69cf688](https://user-images.githubusercontent.com/56003386/167365875-4ecc719e-9573-4481-9865-8bab6305d6d7.jpg)
+
