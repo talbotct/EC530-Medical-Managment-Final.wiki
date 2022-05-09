@@ -1,7 +1,7 @@
-## Overview
+## 1. Overview
 My application can be hosted on a service like Google Compute Engine or run locally for testing.  The app is meant to be connected to a Google Firestore NoSQL Database for its database management.  This allows for easy API calls for managing and accessing the data.  A user is able to create an account or login to an existing account and manage their medical data.  Below you will find a walkthrough of the main features of this application.
 
-## Home, Login, Signup Pages
+## 2. Home, Login, Signup Pages
 Home Page: Default landing page when opening application
 
 ![image](https://user-images.githubusercontent.com/56003386/167353418-c6ec43b2-d0ca-480a-a699-e02057f6a064.png)
@@ -22,7 +22,7 @@ Sign in Error: Invalid credentials are caught and prevented from use
 Dashboard: Contains user information and allows for navigation to other pages to chat, update information and change devices
 ![image](https://user-images.githubusercontent.com/56003386/167354018-20427b84-4f9e-405d-a192-327433f03f24.png)
 
-## Update User Relationships
+## 3. Update User Relationships
 Updating Doctor, Nurse, Patient lists: Pressing those dashboard buttons will allow the user to input or remove users from their relationship lists
 
 ![image](https://user-images.githubusercontent.com/56003386/167354288-c07272a5-2bff-452f-8f72-4a875ad1610e.png)
@@ -31,7 +31,7 @@ Updated information is displayed on user dashboard: The same occurs for updated 
 
 ![image](https://user-images.githubusercontent.com/56003386/167354423-b355585f-45f9-4f00-97b1-6cee1b81ae3e.png)
 
-## Medical Device Management
+## 4. Medical Device Management
 Medical Devices Creation: Devices can be added, altered and results input on this page
 
 ![image](https://user-images.githubusercontent.com/56003386/167354668-cf93f22d-a7f6-4d46-9171-d0089a6b16cb.png)
@@ -45,7 +45,7 @@ Notice the correct username will result in the device appearing
 ![image](https://user-images.githubusercontent.com/56003386/167355028-0a12c801-dbca-447d-a25b-ea085e8522b4.png)
 ![image](https://user-images.githubusercontent.com/56003386/167355105-73e40170-6471-4171-85c9-7326ecf576ea.png)
 
-## Chat and Messaging
+## 5. Chat and Messaging
 Chat and messages can also be accessed from the dashboard: The user can input a username to message and type their message
 
 ![image](https://user-images.githubusercontent.com/56003386/167355267-f0deffdf-8ae0-4902-921c-d0a013dcf2d2.png)
