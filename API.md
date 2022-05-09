@@ -1,5 +1,7 @@
 ## 1. Overview
-This API was developed using a Flask and Flask_Restful framework.  It supports GET, POST, PUT and DELETE requests for managing the various Users, Devices and Chats.  The application can do this similarly to the direct API calls in the framework of the application.  The .json format works best for the Google Firestore database which is why my API calls are done in this manner.  Below are some examples of requests of different types for each document type.  All 4 types of requests are supported for each even if not shown visually.  For an explanation of the different data fields used by each section please see the Data Management page of the wiki.
+This API was developed using a Flask and Flask_Restful framework.  It supports GET, POST, PUT and DELETE requests for managing the various Users, Devices and Chats.  The application can do this similarly to the direct API calls in the framework of the application.  The .json format works best for the Google Firestore database which is why my API calls are done in this manner.  
+
+Below are some examples of requests of different types for each document type.  All 4 types of requests are supported for each even if not shown visually.  For an explanation of the different data fields used by each section please see the Data Management page of the wiki.
 
 ## 2. Users
 
