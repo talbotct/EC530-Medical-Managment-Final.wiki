@@ -27,8 +27,7 @@ Example GET request for chats, document ID automatically assigned from Firestore
 
 Example PUT request for chats, you can see the database change in real time:
 
-![ezgif-4-2bf8302be4](https://user-images.githubusercontent.com/56003386/167364542-ca553df2-cd27-4236-a43a-20f451267eea.gif)
-
+![ezgif-4-2f951a8853](https://user-images.githubusercontent.com/56003386/167364588-84126931-49ec-4d5a-9fdb-b5bd52e65a0a.gif)
 
 ## 4. Devices
 `api.add_resource(deviceList, '/device/')`
