@@ -21,9 +21,14 @@ Example POST request in the .json format:
 
 `api.add_resource(chat, '/chat/<string:chatID>')`
 
-Example GET request for devices, document ID automatically assigned from Firestore can also be used for accessing:
+Example GET request for chats, document ID automatically assigned from Firestore can also be used for accessing:
 
 ![image](https://user-images.githubusercontent.com/56003386/167363333-b3364a74-3b3b-4c03-8aff-ed1b7235d5c6.png)
+
+Example PUT request for chats, you can see the database change in real time:
+
+![image](https://user-images.githubusercontent.com/56003386/167364325-29a7a5a4-6cac-4c3f-af01-9a87eba9a3cc.png)
+
 
 
 ## 4. Devices
